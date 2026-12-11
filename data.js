@@ -1,17 +1,12 @@
 window.COL_DATA = {
-  "asOf": "December 10, 2026",
+  "asOf": "December 11, 2026",
   "us": {
     "headline": 3.7,
-    "headlinePrev": 3.4,
-    "core": 2.6,
-    "catMonth": "September 2026",
-    "metaNote": "BLS \u00b7 September 2026",
+    "headlinePrev": 3.7,
+    "core": 2.9,
+    "catMonth": "November 2026",
+    "metaNote": "BLS \u00b7 November 2026",
     "trend": [
-      {
-        "m": "Mar '25",
-        "v": 2.4,
-        "est": false
-      },
       {
         "m": "Apr '25",
         "v": 2.3,
@@ -96,18 +91,23 @@ window.COL_DATA = {
         "m": "Sep '26",
         "v": 3.7,
         "est": false
+      },
+      {
+        "m": "Nov '26",
+        "v": 3.7,
+        "est": false
       }
     ],
     "shockFromIndex": 12,
     "categories": [
       {
         "name": "Energy",
-        "yoy": 20.4,
+        "yoy": 13.9,
         "reported": true
       },
       {
         "name": "Shelter",
-        "yoy": 3.2,
+        "yoy": 3.7,
         "reported": true
       },
       {
@@ -117,27 +117,27 @@ window.COL_DATA = {
       },
       {
         "name": "Core (ex food/energy)",
-        "yoy": 2.6,
+        "yoy": 2.9,
         "reported": true
       },
       {
         "name": "Food",
-        "yoy": 2.5,
-        "reported": true
-      },
-      {
-        "name": "Apparel",
         "yoy": 3.4,
         "reported": true
       },
       {
+        "name": "Apparel",
+        "yoy": 3.8,
+        "reported": true
+      },
+      {
         "name": "Used cars & trucks",
-        "yoy": -3.3,
+        "yoy": -4.9,
         "reported": true
       },
       {
         "name": "New vehicles",
-        "yoy": 0.7,
+        "yoy": 0.8,
         "reported": true
       }
     ],
