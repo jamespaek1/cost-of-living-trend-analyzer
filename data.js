@@ -1,5 +1,5 @@
 window.COL_DATA = {
-  "asOf": "December 11, 2026",
+  "asOf": "December 12, 2026",
   "us": {
     "headline": 3.7,
     "headlinePrev": 3.7,
